@@ -1,0 +1,22 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+*.o
+*.d
+*.bin
+*.dsk
+*.img
+
+# Simulator logs
+bochsout.txt
+bochsrc.txt
+*.log
+crash.txt
+
+# Editor
+.vscode/
+.idea/
+*.swp
