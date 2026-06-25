@@ -4,6 +4,8 @@ Implementation of preemptive CPU scheduling in the **PintOS** kernel's Threads m
 
 📄 **[Full technical report](./REPORT.pdf)** — design rationale, implementation details, test results, and scheduler comparison.
 
+---
+
 ## What was implemented
 
 | Phase | Component | Files changed |
@@ -21,6 +23,8 @@ Implementation of preemptive CPU scheduling in the **PintOS** kernel's Threads m
 
 **MLFQS.** Dynamically recalculates thread priority from `recent_cpu`, `load_avg`, and `nice`, using 17.14 fixed-point arithmetic (`fixed-point.h`, since the kernel has no floating point). Priority donation is disabled in this mode, per the PintOS spec.
 
+---
+
 ## Test results
 
 22 of 27 tests pass under QEMU. The 5 remaining MLFQS tests (`mlfqs-recent-1`, `mlfqs-load-60`, `mlfqs-load-avg`, `mlfqs-fair-2`, `mlfqs-fair-20`) time out — they simulate several minutes of real-time execution and QEMU on the dev VM runs slower than real-time. MLFQS correctness is confirmed by the shorter passing tests (`mlfqs-load-1`, `mlfqs-nice-2`, `mlfqs-nice-10`, `mlfqs-block`). See the [report](./REPORT.pdf) for the full per-test breakdown.
@@ -33,6 +37,8 @@ Implementation of preemptive CPU scheduling in the **PintOS** kernel's Threads m
 | MLFQS | 4 (+5 env. timeout) | 9 |
 | **Total** | **22** | **27** |
 
+---
+
 ## Building and running
 
 ```bash
@@ -44,6 +50,8 @@ make check                          # run the full test suite
 ```
 
 Requires the PintOS toolchain (cross-compiler + QEMU or Bochs). See [`docs/`](./docs) for per-assignment setup notes.
+
+---
 
 ## Repo layout
 
@@ -60,10 +68,13 @@ docs/         # assignment specs
 REPORT.pdf    # full write-up: design, implementation, results, challenges
 ```
 
+---
+
 ## Acknowledgements
 
 Base skeleton adapted from the Operating Systems course at Peking University (PKU-OS), itself adapted from Ryan Huang's (JHU) course, originally from [Stanford's PintOS](http://pintos-os.org) by Ben Pfaff et al. See [`src/LICENSE`](./src/LICENSE).
 
+---
 
 ## Author
 
