@@ -63,3 +63,14 @@ REPORT.pdf    # full write-up: design, implementation, results, challenges
 ## Acknowledgements
 
 Base skeleton adapted from the Operating Systems course at Peking University (PKU-OS), itself adapted from Ryan Huang's (JHU) course, originally from [Stanford's PintOS](http://pintos-os.org) by Ben Pfaff et al. See [`src/LICENSE`](./src/LICENSE).
+
+
+## Author
+
+**Dheeraj Goyal**
+* Department of Computer Science & Engineering, IIT (BHU) Varanasi
+* GitHub: [@goyal070507-cpu](https://github.com/goyal070507-cpu)
+
+**Hriday Kishore Vaishya**
+* Department of Computer Science & Engineering, IIT (BHU) Varanasi
+* GitHub: [@hriday2007](https://github.com/hriday2007)
